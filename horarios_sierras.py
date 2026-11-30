@@ -3,6 +3,7 @@ from bs4 import BeautifulSoup
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
 import json
+import time
 
 TZ_ARG = timezone(timedelta(hours=-3))
 
@@ -14,8 +15,7 @@ TOKENS = {
     "Grupo Sarmiento": "C22TQeAa5+Twx8DXnrSPl+daVwqCOJxNR3NF5dp+y1E=",
 }
 
-
-def obtener_horarios_empresa(nombre_grupo: str, token: str, ida_a_altagracia: bool, fecha: str) -> list[dict]:
+def obtener_horarios_empresa(nombre_grupo: str, token: str, ida_a_altagracia: bool, fecha: str, intentos: int = 3) -> list[dict]:
     origen, destino = (ORIGEN_CBA, DESTINO_AGR) if ida_a_altagracia else (DESTINO_AGR, ORIGEN_CBA)
 
     url = "https://ecommerce.centraldepasajes.com.ar/empresa.aspx"
@@ -34,42 +34,51 @@ def obtener_horarios_empresa(nombre_grupo: str, token: str, ida_a_altagracia: bo
         "Accept-Language": "es-AR,es;q=0.9",
     }
 
-    try:
-        with requests.Session() as session:
-            resp = session.get(url, params=params, headers=headers, timeout=15)
-            resp.raise_for_status()
-    except requests.RequestException as e:
-        print(f"Error consultando {nombre_grupo}: {e}")
-        return []
+    for intento in range(1, intentos + 1):
+        try:
+            with requests.Session() as session:
+                resp = session.get(url, params=params, headers=headers, timeout=25)
+                resp.raise_for_status()
+        except requests.RequestException as e:
+            print(f"[{intento}/{intentos}] Error consultando {nombre_grupo} ({fecha}): {e}")
+            time.sleep(3)
+            continue
 
-    soup = BeautifulSoup(resp.text, "html.parser")
-    servicios = []
+        soup = BeautifulSoup(resp.text, "html.parser")
+        servicios = []
 
-    for card in soup.select("#servicios div.card"):
-        salida = card.select_one(".salida .hora")
-        llegada = card.select_one(".llegada .hora")
-        duracion = card.select_one(".tiempo-viaje")
-        empresa_img = card.select_one("img.logoapp")
-        tipo = card.select_one(".servicio span")
-        asientos = card.select_one(".asientos")
+        for card in soup.select("#servicios div.card"):
+            salida = card.select_one(".salida .hora")
+            llegada = card.select_one(".llegada .hora")
+            duracion = card.select_one(".tiempo-viaje")
+            empresa_img = card.select_one("img.logoapp")
+            tipo = card.select_one(".servicio span")
+            asientos = card.select_one(".asientos")
 
-        empresa_nombre = (
-            empresa_img.get("title", "").replace("Viaja por ", "").strip()
-            if empresa_img
-            else nombre_grupo
-        )
+            empresa_nombre = (
+                empresa_img.get("title", "").replace("Viaja por ", "").strip()
+                if empresa_img
+                else nombre_grupo
+            )
 
-        servicios.append({
-            "sale": salida.get_text(strip=True) if salida else "",
-            "llega": llegada.get_text(strip=True) if llegada else "",
-            "duracion": duracion.get_text(strip=True) if duracion else "",
-            "precio": card.get("data-servicio-valor", ""),
-            "empresa": empresa_nombre or nombre_grupo,
-            "servicio": tipo.get_text(strip=True) if tipo else "",
-            "asientos": asientos.get_text(strip=True) if asientos else "",
-        })
+            servicios.append({
+                "sale": salida.get_text(strip=True) if salida else "",
+                "llega": llegada.get_text(strip=True) if llegada else "",
+                "duracion": duracion.get_text(strip=True) if duracion else "",
+                "precio": card.get("data-servicio-valor", ""),
+                "empresa": empresa_nombre or nombre_grupo,
+                "servicio": tipo.get_text(strip=True) if tipo else "",
+                "asientos": asientos.get_text(strip=True) if asientos else "",
+            })
 
-    return servicios
+        if servicios:
+            print(f"OK {nombre_grupo} ({fecha}, ida={ida_a_altagracia}): {len(servicios)} servicios")
+            return servicios
+
+        print(f"[{intento}/{intentos}] 0 servicios para {nombre_grupo} ({fecha}, ida={ida_a_altagracia})")
+        time.sleep(3)
+
+    return []
 
 
 def obtener_todos_los_horarios(ida_a_altagracia: bool = True, fecha: str | None = None) -> list[dict]:
@@ -77,15 +86,10 @@ def obtener_todos_los_horarios(ida_a_altagracia: bool = True, fecha: str | None 
         fecha = datetime.now(TZ_ARG).strftime("%d/%m/%Y")
 
     resultados = []
-    with ThreadPoolExecutor(max_workers=len(TOKENS)) as executor:
-        futuros = [
-            executor.submit(obtener_horarios_empresa, nombre, token, ida_a_altagracia, fecha)
-            for nombre, token in TOKENS.items()
-        ]
-        for f in futuros:
-            resultados.extend(f.result())
+    for nombre, token in TOKENS.items():
+        resultados.extend(obtener_horarios_empresa(nombre, token, ida_a_altagracia, fecha))
+        time.sleep(2)  # Pausa para evitar bloqueos del servidor
 
-    # Eliminar posibles duplicados y ordenar por hora de salida
     vistos = set()
     unicos = []
     for s in sorted(resultados, key=lambda x: x["sale"]):
@@ -95,7 +99,6 @@ def obtener_todos_los_horarios(ida_a_altagracia: bool = True, fecha: str | None 
             unicos.append(s)
 
     return unicos
-
 
 def proximos_colectivos(ida_a_altagracia: bool = True, cantidad: int = 8) -> tuple[str, list[dict]]:
     ahora_dt = datetime.now(TZ_ARG)
@@ -146,3 +149,4 @@ if __name__ == "__main__":
 #        print(f"\n=== Próximos {titulo} ({fecha}) ===")
 #        for s in lista:
 #            print(f"🚌 {s['sale']} -> {s['llega']} ({s['duracion']}) | ${s['precio']} | {s['empresa']} - {s['servicio']}")
+
