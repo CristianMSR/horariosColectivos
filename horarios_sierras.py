@@ -2,6 +2,7 @@ import requests
 from bs4 import BeautifulSoup
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
+import json
 
 TZ_ARG = timezone(timedelta(hours=-3))
 
@@ -113,9 +114,35 @@ def proximos_colectivos(ida_a_altagracia: bool = True, cantidad: int = 8) -> tup
     return hoy_str, proximos[:cantidad]
 
 
+def generar_json(archivo: str = "horarios.json"):
+    ahora = datetime.now(TZ_ARG)
+    hoy = ahora.strftime("%d/%m/%Y")
+    manana = (ahora + timedelta(days=1)).strftime("%d/%m/%Y")
+
+    datos = {
+        "actualizado": ahora.isoformat(),
+        "fechas": {
+            hoy: {
+                "cba_agr": obtener_todos_los_horarios(True, hoy),
+                "agr_cba": obtener_todos_los_horarios(False, hoy),
+            },
+            manana: {
+                "cba_agr": obtener_todos_los_horarios(True, manana),
+                "agr_cba": obtener_todos_los_horarios(False, manana),
+            },
+        },
+    }
+
+    with open(archivo, "w", encoding="utf-8") as f:
+        json.dump(datos, f, ensure_ascii=False, indent=2)
+
 if __name__ == "__main__":
-    for ida, titulo in [(True, "Córdoba -> Alta Gracia"), (False, "Alta Gracia -> Córdoba")]:
-        fecha, lista = proximos_colectivos(ida_a_altagracia=ida)
-        print(f"\n=== Próximos {titulo} ({fecha}) ===")
-        for s in lista:
-            print(f"🚌 {s['sale']} -> {s['llega']} ({s['duracion']}) | ${s['precio']} | {s['empresa']} - {s['servicio']}")
+    generar_json()
+
+
+#if __name__ == "__main__":
+#    for ida, titulo in [(True, "Córdoba -> Alta Gracia"), (False, "Alta Gracia -> Córdoba")]:
+#        fecha, lista = proximos_colectivos(ida_a_altagracia=ida)
+#        print(f"\n=== Próximos {titulo} ({fecha}) ===")
+#        for s in lista:
+#            print(f"🚌 {s['sale']} -> {s['llega']} ({s['duracion']}) | ${s['precio']} | {s['empresa']} - {s['servicio']}")
