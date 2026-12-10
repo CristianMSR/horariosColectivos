@@ -1,152 +1,8 @@
 {
-  "actualizado": "2026-12-09T15:46:00.152238-03:00",
+  "actualizado": "2026-12-10T17:41:51.754497-03:00",
   "fechas": {
-    "09/12/2026": {
+    "10/12/2026": {
       "cba_agr": [
-        {
-          "sale": "16:00",
-          "llega": "17:17",
-          "duracion": "01h 17m",
-          "precio": "6500",
-          "empresa": "Sierras de Calamuchita",
-          "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
-        },
-        {
-          "sale": "16:10",
-          "llega": "17:15",
-          "duracion": "01h 05m",
-          "precio": "6500",
-          "empresa": "Sarmiento",
-          "servicio": "Regular Diferencial",
-          "asientos": "Quedan 21 asientos disponibles"
-        },
-        {
-          "sale": "16:15",
-          "llega": "17:32",
-          "duracion": "01h 17m",
-          "precio": "6500",
-          "empresa": "Sierras de Calamuchita",
-          "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
-        },
-        {
-          "sale": "16:30",
-          "llega": "17:47",
-          "duracion": "01h 17m",
-          "precio": "6500",
-          "empresa": "Sierras de Calamuchita",
-          "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
-        },
-        {
-          "sale": "16:40",
-          "llega": "17:45",
-          "duracion": "01h 05m",
-          "precio": "6500",
-          "empresa": "Sarmiento",
-          "servicio": "Regular Diferencial",
-          "asientos": "Quedan 22 asientos disponibles"
-        },
-        {
-          "sale": "16:45",
-          "llega": "18:02",
-          "duracion": "01h 17m",
-          "precio": "6500",
-          "empresa": "Sierras de Calamuchita",
-          "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
-        },
-        {
-          "sale": "17:00",
-          "llega": "18:17",
-          "duracion": "01h 17m",
-          "precio": "6500",
-          "empresa": "Sierras de Calamuchita",
-          "servicio": "Comun",
-          "asientos": "Quedan 44 asientos disponibles"
-        },
-        {
-          "sale": "17:05",
-          "llega": "18:10",
-          "duracion": "01h 05m",
-          "precio": "6500",
-          "empresa": "Sarmiento",
-          "servicio": "Regular Diferencial",
-          "asientos": "Quedan 24 asientos disponibles"
-        },
-        {
-          "sale": "17:10",
-          "llega": "18:27",
-          "duracion": "01h 17m",
-          "precio": "6500",
-          "empresa": "Sierras de Calamuchita",
-          "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
-        },
-        {
-          "sale": "17:10",
-          "llega": "18:40",
-          "duracion": "01h 30m",
-          "precio": "6500",
-          "empresa": "Sarmiento",
-          "servicio": "Regular Comun",
-          "asientos": "Quedan 38 asientos disponibles"
-        },
-        {
-          "sale": "17:20",
-          "llega": "18:37",
-          "duracion": "01h 17m",
-          "precio": "6500",
-          "empresa": "Sierras de Calamuchita",
-          "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
-        },
-        {
-          "sale": "17:20",
-          "llega": "18:25",
-          "duracion": "01h 05m",
-          "precio": "6500",
-          "empresa": "Sarmiento",
-          "servicio": "Regular Diferencial",
-          "asientos": "Quedan 23 asientos disponibles"
-        },
-        {
-          "sale": "17:30",
-          "llega": "18:47",
-          "duracion": "01h 17m",
-          "precio": "6500",
-          "empresa": "Sierras de Calamuchita",
-          "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
-        },
-        {
-          "sale": "17:40",
-          "llega": "18:57",
-          "duracion": "01h 17m",
-          "precio": "6500",
-          "empresa": "Sierras de Calamuchita",
-          "servicio": "Comun",
-          "asientos": "Quedan 44 asientos disponibles"
-        },
-        {
-          "sale": "17:50",
-          "llega": "19:07",
-          "duracion": "01h 17m",
-          "precio": "6500",
-          "empresa": "Sierras de Calamuchita",
-          "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
-        },
-        {
-          "sale": "17:50",
-          "llega": "18:55",
-          "duracion": "01h 05m",
-          "precio": "6500",
-          "empresa": "Sarmiento",
-          "servicio": "Regular Diferencial",
-          "asientos": "Quedan 24 asientos disponibles"
-        },
         {
           "sale": "18:00",
           "llega": "19:17",
@@ -154,7 +10,7 @@
           "precio": "6500",
           "empresa": "Sierras de Calamuchita",
           "servicio": "Comun",
-          "asientos": "Quedan 43 asientos disponibles"
+          "asientos": "Quedan 44 asientos disponibles"
         },
         {
           "sale": "18:10",
@@ -172,7 +28,7 @@
           "precio": "6500",
           "empresa": "Sierras de Calamuchita",
           "servicio": "Comun",
-          "asientos": "Quedan 44 asientos disponibles"
+          "asientos": "Quedan 45 asientos disponibles"
         },
         {
           "sale": "18:20",
@@ -190,7 +46,7 @@
           "precio": "6500",
           "empresa": "Sierras de Calamuchita",
           "servicio": "Comun",
-          "asientos": "Quedan 44 asientos disponibles"
+          "asientos": "Quedan 45 asientos disponibles"
         },
         {
           "sale": "18:40",
@@ -208,7 +64,7 @@
           "precio": "6500",
           "empresa": "Sarmiento",
           "servicio": "Regular Comun",
-          "asientos": "Quedan 38 asientos disponibles"
+          "asientos": "Quedan 48 asientos disponibles"
         },
         {
           "sale": "18:45",
@@ -343,7 +199,7 @@
           "precio": "6500",
           "empresa": "Sierras de Calamuchita",
           "servicio": "Comun",
-          "asientos": "Quedan 44 asientos disponibles"
+          "asientos": "Quedan 45 asientos disponibles"
         },
         {
           "sale": "21:20",
@@ -370,7 +226,7 @@
           "precio": "6500",
           "empresa": "Sierras de Calamuchita",
           "servicio": "Comun",
-          "asientos": "Quedan 44 asientos disponibles"
+          "asientos": "Quedan 45 asientos disponibles"
         },
         {
           "sale": "21:50",
@@ -437,141 +293,6 @@
         }
       ],
       "agr_cba": [
-        {
-          "sale": "16:00",
-          "llega": "17:05",
-          "duracion": "01h 05m",
-          "precio": "6500",
-          "empresa": "Sierras de Calamuchita",
-          "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
-        },
-        {
-          "sale": "16:10",
-          "llega": "17:15",
-          "duracion": "01h 05m",
-          "precio": "6500",
-          "empresa": "Sierras de Calamuchita",
-          "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
-        },
-        {
-          "sale": "16:10",
-          "llega": "17:15",
-          "duracion": "01h 05m",
-          "precio": "6500",
-          "empresa": "Sarmiento",
-          "servicio": "Regular Diferencial",
-          "asientos": "Quedan 24 asientos disponibles"
-        },
-        {
-          "sale": "16:20",
-          "llega": "17:25",
-          "duracion": "01h 05m",
-          "precio": "6500",
-          "empresa": "Sierras de Calamuchita",
-          "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
-        },
-        {
-          "sale": "16:30",
-          "llega": "17:35",
-          "duracion": "01h 05m",
-          "precio": "6500",
-          "empresa": "Sierras de Calamuchita",
-          "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
-        },
-        {
-          "sale": "16:40",
-          "llega": "17:45",
-          "duracion": "01h 05m",
-          "precio": "6500",
-          "empresa": "Sierras de Calamuchita",
-          "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
-        },
-        {
-          "sale": "16:40",
-          "llega": "17:45",
-          "duracion": "01h 05m",
-          "precio": "6500",
-          "empresa": "Sarmiento",
-          "servicio": "Regular Diferencial",
-          "asientos": "Quedan 24 asientos disponibles"
-        },
-        {
-          "sale": "16:50",
-          "llega": "17:55",
-          "duracion": "01h 05m",
-          "precio": "6500",
-          "empresa": "Sierras de Calamuchita",
-          "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
-        },
-        {
-          "sale": "16:50",
-          "llega": "18:20",
-          "duracion": "01h 30m",
-          "precio": "6500",
-          "empresa": "Sarmiento",
-          "servicio": "Regular Comun",
-          "asientos": "Quedan 38 asientos disponibles"
-        },
-        {
-          "sale": "17:00",
-          "llega": "18:05",
-          "duracion": "01h 05m",
-          "precio": "6500",
-          "empresa": "Sierras de Calamuchita",
-          "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
-        },
-        {
-          "sale": "17:10",
-          "llega": "18:15",
-          "duracion": "01h 05m",
-          "precio": "6500",
-          "empresa": "Sarmiento",
-          "servicio": "Regular Diferencial",
-          "asientos": "Quedan 24 asientos disponibles"
-        },
-        {
-          "sale": "17:15",
-          "llega": "18:20",
-          "duracion": "01h 05m",
-          "precio": "6500",
-          "empresa": "Sierras de Calamuchita",
-          "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
-        },
-        {
-          "sale": "17:25",
-          "llega": "18:30",
-          "duracion": "01h 05m",
-          "precio": "6500",
-          "empresa": "Sarmiento",
-          "servicio": "Regular Diferencial",
-          "asientos": "Quedan 24 asientos disponibles"
-        },
-        {
-          "sale": "17:30",
-          "llega": "18:35",
-          "duracion": "01h 05m",
-          "precio": "6500",
-          "empresa": "Sierras de Calamuchita",
-          "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
-        },
-        {
-          "sale": "17:45",
-          "llega": "18:50",
-          "duracion": "01h 05m",
-          "precio": "6500",
-          "empresa": "Sierras de Calamuchita",
-          "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
-        },
         {
           "sale": "17:55",
           "llega": "19:00",
@@ -808,7 +529,7 @@
         }
       ]
     },
-    "10/12/2026": {
+    "11/12/2026": {
       "cba_agr": [
         {
           "sale": "05:00",
@@ -826,7 +547,7 @@
           "precio": "6500",
           "empresa": "Sierras de Calamuchita",
           "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
+          "asientos": "Quedan 44 asientos disponibles"
         },
         {
           "sale": "05:40",
@@ -853,7 +574,7 @@
           "precio": "6500",
           "empresa": "Sierras de Calamuchita",
           "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
+          "asientos": "Quedan 44 asientos disponibles"
         },
         {
           "sale": "06:25",
@@ -997,7 +718,7 @@
           "precio": "6500",
           "empresa": "Sarmiento",
           "servicio": "Regular Diferencial",
-          "asientos": "Quedan 20 asientos disponibles"
+          "asientos": "Quedan 24 asientos disponibles"
         },
         {
           "sale": "08:45",
@@ -1024,7 +745,7 @@
           "precio": "6500",
           "empresa": "Sierras de Calamuchita",
           "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
+          "asientos": "Quedan 44 asientos disponibles"
         },
         {
           "sale": "09:10",
@@ -1204,7 +925,7 @@
           "precio": "6500",
           "empresa": "Sierras de Calamuchita",
           "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
+          "asientos": "Quedan 44 asientos disponibles"
         },
         {
           "sale": "12:10",
@@ -1240,7 +961,7 @@
           "precio": "6500",
           "empresa": "Sierras de Calamuchita",
           "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
+          "asientos": "Quedan 44 asientos disponibles"
         },
         {
           "sale": "12:40",
@@ -1944,7 +1665,7 @@
           "precio": "6500",
           "empresa": "Sierras de Calamuchita",
           "servicio": "Comun",
-          "asientos": "Quedan 43 asientos disponibles"
+          "asientos": "Quedan 45 asientos disponibles"
         },
         {
           "sale": "05:40",
@@ -1998,7 +1719,7 @@
           "precio": "6500",
           "empresa": "Sarmiento",
           "servicio": "Regular Diferencial",
-          "asientos": "Quedan 16 asientos disponibles"
+          "asientos": "Quedan 13 asientos disponibles"
         },
         {
           "sale": "06:20",
@@ -2034,7 +1755,7 @@
           "precio": "6500",
           "empresa": "Sarmiento",
           "servicio": "Regular Diferencial",
-          "asientos": "Quedan 10 asientos disponibles"
+          "asientos": "Quedan 13 asientos disponibles"
         },
         {
           "sale": "06:40",
@@ -2115,7 +1836,7 @@
           "precio": "6500",
           "empresa": "Sierras de Calamuchita",
           "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
+          "asientos": "Quedan 44 asientos disponibles"
         },
         {
           "sale": "07:45",
@@ -2142,7 +1863,7 @@
           "precio": "6500",
           "empresa": "Sierras de Calamuchita",
           "servicio": "Comun",
-          "asientos": "Quedan 43 asientos disponibles"
+          "asientos": "Quedan 45 asientos disponibles"
         },
         {
           "sale": "08:15",
@@ -2160,7 +1881,7 @@
           "precio": "6500",
           "empresa": "Sarmiento",
           "servicio": "Regular Diferencial",
-          "asientos": "Quedan 23 asientos disponibles"
+          "asientos": "Quedan 24 asientos disponibles"
         },
         {
           "sale": "08:30",
@@ -2187,7 +1908,7 @@
           "precio": "6500",
           "empresa": "Sarmiento",
           "servicio": "Regular Diferencial",
-          "asientos": "Quedan 23 asientos disponibles"
+          "asientos": "Quedan 22 asientos disponibles"
         },
         {
           "sale": "09:00",
@@ -2286,7 +2007,7 @@
           "precio": "6500",
           "empresa": "Sarmiento",
           "servicio": "Regular Diferencial",
-          "asientos": "Quedan 23 asientos disponibles"
+          "asientos": "Quedan 24 asientos disponibles"
         },
         {
           "sale": "10:30",
@@ -2295,7 +2016,7 @@
           "precio": "6500",
           "empresa": "Sierras de Calamuchita",
           "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
+          "asientos": "Quedan 44 asientos disponibles"
         },
         {
           "sale": "10:45",
@@ -2313,7 +2034,7 @@
           "precio": "6500",
           "empresa": "Sarmiento",
           "servicio": "Regular Diferencial",
-          "asientos": "Quedan 22 asientos disponibles"
+          "asientos": "Quedan 24 asientos disponibles"
         },
         {
           "sale": "11:00",
@@ -2466,7 +2187,7 @@
           "precio": "6500",
           "empresa": "Sierras de Calamuchita",
           "servicio": "Comun",
-          "asientos": "Quedan 45 asientos disponibles"
+          "asientos": "Quedan 44 asientos disponibles"
         },
         {
           "sale": "13:40",
@@ -2853,7 +2574,7 @@
           "precio": "6500",
           "empresa": "Sarmiento",
           "servicio": "Regular Diferencial",
-          "asientos": "Quedan 24 asientos disponibles"
+          "asientos": "Quedan 23 asientos disponibles"
         },
         {
           "sale": "19:30",
